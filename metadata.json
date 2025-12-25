@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Celestial Christmas Tree",
+  "description": "An interactive 3D Christmas experience using Three.js and MediaPipe hand tracking. Control the tree with gestures and add your own memories through a photo wall.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
